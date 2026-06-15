@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Curriculum Scope &amp; Sequence — Alpha School</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f6f3;
+    --card:#ffffff;
+    --ink:#1c1c1a;
+    --muted:#6b6b66;
+    --faint:#9a9a93;
+    --line:#ebebe6;
+    --chip-bg:#fafafa;
+    --chip-border:#e2e2dc;
+    --teal:#1f8a70;
+    --c-fluency:#6366f1;
+    --c-math:#1f9d74;
+    --c-reading:#d9772e;
+    --c-language:#7c5cd6;
+    --c-vocab:#c39a36;
+    --c-science:#1f9d74;
+    --c-social:#b03a55;
+    --c-writing:#3b6fd4;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.5;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:880px;margin:0 auto;padding:56px 24px 72px;}
+  .logo{display:flex;align-items:center;gap:8px;font-weight:700;font-size:20px;letter-spacing:-.01em;}
+  .logo .alpha{font-family:'Lora',Georgia,serif;color:var(--teal);font-size:24px;line-height:1;}
+  .eyebrow{margin-top:34px;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);}
+  h1{font-family:'Lora',Georgia,serif;font-weight:600;font-size:54px;line-height:1.04;letter-spacing:-.015em;margin:10px 0 0;}
+  .lede{margin:22px 0 0;font-size:17px;color:var(--muted);max-width:620px;}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;}
+  .pill{font-size:13px;color:#4a4a45;background:#fff;border:1px solid var(--chip-border);border-radius:999px;padding:7px 14px;}
+  .rule{border:none;border-top:1px solid var(--line);margin:34px 0 28px;}
+  .card{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-left:3px solid var(--accent,#ccc);
+    border-radius:14px;
+    padding:26px 30px;
+    margin:0 0 20px;
+    box-shadow:0 1px 2px rgba(20,20,15,.04);
+  }
+  .card-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:6px;}
+  .card-title{display:flex;align-items:center;gap:11px;font-family:'Lora',Georgia,serif;font-size:23px;font-weight:600;}
+  .dot{width:9px;height:9px;border-radius:50%;background:var(--accent,#ccc);flex:none;}
+  .grade{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);white-space:nowrap;}
+  .subgroup{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--accent,#999);margin:20px 0 2px;}
+  .row{display:grid;grid-template-columns:minmax(150px,34%) 1fr;gap:18px;align-items:start;padding:16px 0;border-top:1px solid var(--line);}
+  .row:first-of-type{border-top:none;}
+  .prog{font-weight:600;font-size:15px;}
+  .prog .sub{display:block;font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);margin-top:5px;line-height:1.4;}
+  .links{display:flex;flex-wrap:wrap;gap:8px;}
+  .chip{
+    display:inline-flex;align-items:center;gap:6px;
+    font-size:13px;color:#33332f;text-decoration:none;
+    background:var(--chip-bg);border:1px solid var(--chip-border);
+    border-radius:8px;padding:6px 11px;transition:background .12s,border-color .12s;
+  }
+  .chip:hover{background:#f1f1ec;border-color:#d4d4cc;}
+  .chip .ext{font-size:11px;color:var(--faint);}
+  .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:34px;font-size:13px;color:var(--faint);}
+  @media (max-width:560px){
+    h1{font-size:40px;}
+    .wrap{padding:40px 18px 56px;}
+    .card{padding:22px 20px;}
+    .row{grid-template-columns:1fr;gap:10px;}
+    .card-head{flex-direction:column;align-items:flex-start;gap:4px;}
+  }
+</style>
+</head>
+<body>
+<!--
+  Curriculum Scope & Sequence — visual replica. All buttons linked.
+-->
+<div class="wrap">
+
+  <div class="logo"><span class="alpha">&alpha;</span> Alpha School</div>
+
+  <div class="eyebrow">Academic Framework</div>
+  <h1>Curriculum Scope &amp; Sequence</h1>
+  <p class="lede">Every subject is mapped to standards-aligned programs and their scope &amp; sequence documentation — scoped and sequenced by our academic team to matrix and monitor each student's learning.</p>
+
+  <div class="meta">
+    <span class="pill">8 subject areas</span>
+    <span class="pill">25+ aligned programs</span>
+    <span class="pill">Common Core &amp; TEKS</span>
+    <span class="pill">Pre-K – Grade 8</span>
+  </div>
+
+  <hr class="rule">
+
+  <!-- Math Fact Fluency -->
+  <section class="card" style="--accent:var(--c-fluency)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Math Fact Fluency</div>
+      <div class="grade">Fluency · K–5</div>
+    </div>
+    <div class="row">
+      <div class="prog">AlphaNumbers</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/document/d/1NeYYEN87UR8BQn94jJQGh_4i4OVtaecNf4SmfFbL18w/edit" target="_blank" rel="noopener">FastMath Scope &amp; Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Math Raiders</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/document/d/1NeYYEN87UR8BQn94jJQGh_4i4OVtaecNf4SmfFbL18w/edit" target="_blank" rel="noopener">FastMath Scope &amp; Sequence <span class="ext">↗</span></a></div>
+    </div>
+  </section>
+
+  <!-- Math -->
+  <section class="card" style="--accent:var(--c-math)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Math</div>
+      <div class="grade">K–8</div>
+    </div>
+    <div class="row">
+      <div class="prog">Happy Numbers</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1JpMlRGfFbnFKZybohGbkDqty5bGncULBtc1FztAaVyI/edit?usp=sharing" target="_blank" rel="noopener">Happy Numbers Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Math Quest</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/document/d/1ShpgRL41iaDfRhABtGA-QaBUc_K7LsdQaHOcYECMHQE/edit?usp=sharing" target="_blank" rel="noopener">Math Quest Scope &amp; Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Zearn</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1KGuO0aElXzbstCkinY_EeJdUzd3xqEL7MXxCUGIBusg/edit?usp=sharing" target="_blank" rel="noopener">Zearn Scope &amp; Sequence (K–3) <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Math Cakes</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/17mxEfw82U0YNZpZ-L2SZtFZXnpgFvIG8IcJCIwqP5Uc/edit" target="_blank" rel="noopener">Math Cakes Scope &amp; Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Math Academy</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1X9HRhor5LHemzfvzXZgAdmbCpZF6IgLD/edit?usp=sharing" target="_blank" rel="noopener">Math Academy Scope &amp; Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Math Mastery<span class="sub">Alpha Math · TimeBack Math</span></div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1NQG0Pt72SZOcrKCBJP92qAeIuRc261C8HoF_hA4UoPA/edit?usp=sharing" target="_blank" rel="noopener">Hole-Filling Content, K–8 <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">TEKS Math Supplements</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1L7RyObn0hmk9KlfN9xk39lvUSwCPvjb3CpeRS-M2yTE/edit" target="_blank" rel="noopener">G6–G7 TEKS Supplement S&amp;S <span class="ext">↗</span></a></div>
+    </div>
+  </section>
+
+  <!-- Reading -->
+  <section class="card" style="--accent:var(--c-reading)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Reading</div>
+      <div class="grade">Pre-K – Grade 8</div>
+    </div>
+
+    <div class="subgroup">Early Reading · K–Grade 2</div>
+    <div class="row">
+      <div class="prog">Mentava</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/17Y_APA-l2_es6BREvrNFJ4FaBO-w4BbJq163Q5W2S-4/edit?usp=sharing" target="_blank" rel="noopener">Mentava Basics S&amp;S <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Alpha Phonics</div>
+      <div class="links"><a class="chip" href="https://drive.google.com/file/d/1Ehj5psCQuKrJ8ouCvp1uc6yo1aAI0TTy/view?usp=sharing" target="_blank" rel="noopener">Alpha Phonics Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">Alpha Reading Fluency</div>
+      <div class="links"><a class="chip" href="https://drive.google.com/file/d/1G1O9ti7Jk4Re9ALnvdKBS8tL3EOzGWnb/view?usp=sharing" target="_blank" rel="noopener">Alpha Reading Fluency Sequence <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">ANTON</div>
+      <div class="links"><a class="chip" href="https://drive.google.com/file/d/1Pd_mI1sxT_W-GVmSjYTn7ThS9IjcXSEn/view?usp=sharing" target="_blank" rel="noopener">ANTON Pre-K–G2 <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">MobyMax</div>
+      <div class="links"><a class="chip" href="https://drive.google.com/file/d/1Z9Bu7_g5JFeMiHqP3J73KsaXwmP6eSnG/view?usp=sharing" target="_blank" rel="noopener">MobyMax Reading S&amp;S, G1–G2 <span class="ext">↗</span></a></div>
+    </div>
+
+    <div class="subgroup">Reading · Grade 3–8</div>
+    <div class="row">
+      <div class="prog">Alpha Read</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1edWEKYOAHJWqQgEvJgUD87eNj3f8GT5dkTdHlNoJjb4/edit?usp=sharing" target="_blank" rel="noopener">Alpha Read v3 Standards <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">MobyMax</div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1k60IPjb-ZaRM7cucCmyJuyXMZie6-V_-ieHe4z-s908/edit?usp=sharing" target="_blank" rel="noopener">MobyMax Reading Skills, Literature / Informational 3–8 <span class="ext">↗</span></a></div>
+    </div>
+  </section>
+
+  <!-- Language -->
+  <section class="card" style="--accent:var(--c-language)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Language</div>
+      <div class="grade">K–Grade 8</div>
+    </div>
+    <div class="row">
+      <div class="prog">MobyMax</div>
+      <div class="links">
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1d50c75TNDIyO3vvCMHp36EfOutMBwxr5C50FR8bHMLs/edit?pli=1&amp;gid=1856726590#gid=1856726590" target="_blank" rel="noopener">Language Skill &amp; Content Coverage <span class="ext">↗</span></a>
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1d50c75TNDIyO3vvCMHp36EfOutMBwxr5C50FR8bHMLs/edit?pli=1&amp;gid=794521287#gid=794521287" target="_blank" rel="noopener">All MobyMax Skills <span class="ext">↗</span></a>
+      </div>
+    </div>
+    <div class="row">
+      <div class="prog">Freckle</div>
+      <div class="links">
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1d50c75TNDIyO3vvCMHp36EfOutMBwxr5C50FR8bHMLs/edit?pli=1&amp;gid=1856726590#gid=1856726590" target="_blank" rel="noopener">Language Skill &amp; Content Coverage <span class="ext">↗</span></a>
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1d50c75TNDIyO3vvCMHp36EfOutMBwxr5C50FR8bHMLs/edit?pli=1&amp;gid=1856726590#gid=1856726590" target="_blank" rel="noopener">Freckle Grades 3–8 ELA Skills <span class="ext">↗</span></a>
+      </div>
+    </div>
+    <div class="row">
+      <div class="prog">Lalilo<span class="sub">K–Grade 2</span></div>
+      <div class="links">
+        <a class="chip" href="https://resources.lalilo.com/scope-and-sequences.pdf" target="_blank" rel="noopener">Lalilo Scope &amp; Sequence <span class="ext">↗</span></a>
+        <a class="chip" href="https://drive.google.com/file/d/1FVut1VuF7eX68OEK76qNw9zk-cTwd7ag/view?usp=sharing" target="_blank" rel="noopener">Lalilo Catalogue <span class="ext">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vocabulary -->
+  <section class="card" style="--accent:var(--c-vocab)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Vocabulary</div>
+      <div class="grade">Grade 3 – High School</div>
+    </div>
+    <div class="row">
+      <div class="prog">VocabLoco</div>
+      <div class="links">
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1yEz9dJNjGS02NatRDhGC3be96z2PkKJuYt1XNHO5FXw/edit?gid=1775685653#gid=1775685653" target="_blank" rel="noopener">Vocabulary Tests — Word Lists <span class="ext">↗</span></a>
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1yEz9dJNjGS02NatRDhGC3be96z2PkKJuYt1XNHO5FXw/edit?gid=251049239#gid=251049239" target="_blank" rel="noopener">VocabLoco G3–G5 <span class="ext">↗</span></a>
+      </div>
+    </div>
+    <div class="row">
+      <div class="prog">Membean</div>
+      <div class="links">
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1yEz9dJNjGS02NatRDhGC3be96z2PkKJuYt1XNHO5FXw/edit?gid=1775685653#gid=1775685653" target="_blank" rel="noopener">Vocabulary Tests — Word Lists <span class="ext">↗</span></a>
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1yEz9dJNjGS02NatRDhGC3be96z2PkKJuYt1XNHO5FXw/edit?gid=836234986#gid=836234986" target="_blank" rel="noopener">Membean Vocab G6–G10 &amp; High School <span class="ext">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Science -->
+  <section class="card" style="--accent:var(--c-science)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Science</div>
+      <div class="grade">Grade 3–5</div>
+    </div>
+    <div class="row">
+      <div class="prog">MobyMax</div>
+      <div class="links">
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1j7SVnxJPHpUmMkrt41gNTYDRX2mNqHq6TulE7oPFQAM/edit?usp=sharing" target="_blank" rel="noopener">Science G3–5 MobyMax Courses <span class="ext">↗</span></a>
+        <a class="chip" href="https://docs.google.com/spreadsheets/d/1j7SVnxJPHpUmMkrt41gNTYDRX2mNqHq6TulE7oPFQAM/edit?usp=sharing" target="_blank" rel="noopener">MobyMax G3–5 Lessons <span class="ext">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Studies -->
+  <section class="card" style="--accent:var(--c-social)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Social Studies</div>
+      <div class="grade">K–8</div>
+    </div>
+    <div class="row">
+      <div class="prog">AS3 Framework for Social Studies<span class="sub">V7.0</span></div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1fyeoGses4PuMnDCDlo3NXpdfgc6o58D7ElOOIEiGvkw/edit?gid=0#gid=0" target="_blank" rel="noopener">Standards K–8 <span class="ext">↗</span></a></div>
+    </div>
+    <div class="row">
+      <div class="prog">G3 SS Activity Ledger<span class="sub">V6</span></div>
+      <div class="links"><a class="chip" href="https://docs.google.com/spreadsheets/d/1ri-yXB4zG152IulQvDCIh4lER0TU9a6Q3kUskwPp-uw/edit?gid=1556988507#gid=1556988507" target="_blank" rel="noopener">G3 Final Ledger <span class="ext">↗</span></a></div>
+    </div>
+  </section>
+
+  <!-- Writing -->
+  <section class="card" style="--accent:var(--c-writing)">
+    <div class="card-head">
+      <div class="card-title"><span class="dot"></span>Writing</div>
+      <div class="grade">Grade 3–8</div>
+    </div>
+    <div class="row">
+      <div class="prog">AlphaWrite</div>
+      <div class="links">
+        <a class="chip" href="https://drive.google.com/file/d/1199WHFxdtkiUHGqem7PH9wh1xRLbuCAb/view?usp=sharing" target="_blank" rel="noopener">AlphaWrite Skill Plan <span class="ext">↗</span></a>
+        <a class="chip" href="https://drive.google.com/file/d/1_Sq9Dd5bsxkNHmU2RlHVV9smYU3rkHF2/view?usp=sharing" target="_blank" rel="noopener">AlphaWrite Knowledge Tree <span class="ext">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <div class="foot">
+    <span>Academics Team · Alpha School</span>
+    <span>Curriculum index · June 2026</span>
+  </div>
+
+</div>
+</body>
+</html>
